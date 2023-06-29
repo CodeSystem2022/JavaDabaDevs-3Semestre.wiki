@@ -2,7 +2,7 @@
 
 ## [1. Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/1.-Ejercicios-primera-semana-Proyecto-PC-MUNDO)
 ## 2. Segunda semana
-## [3. Ejercicios tercera semana-Bloque y muchos más]()
+## [3. Ejercicios tercera semana-Bloque y muchos más](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/3.-Ejercicios-tercera-semana-Bloque-y-muchos-m%C3%A1s)
 ## [4. Ejercicios cuarta semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso]()
 ## [5. Ejercicios quinta semana-Sobreescritura, Polimorfismo y instanceof.]()
 ## [6. Ejercicios sexta semana-Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción]()
