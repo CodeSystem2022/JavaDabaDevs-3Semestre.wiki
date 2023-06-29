@@ -45,5 +45,5 @@
 ### 9. Ejercicios semana 9-Capa de Datos: Logging y Postgresql Parte 2
 ### 10. Ejercicios semana 10 - Capa de Datos Parte 3
 ### 11. Ejercicios semana 11 - Pool de conexiones con Python y Postgresql
-### 12. Décimo segunda semana-No hubo desarrollo
+### 12. Semana 12 -No hubo desarrollo
 ### 13. Ejercicios semana 13 - Pool de conexiones con Python y Postgresql Parte 2
