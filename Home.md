@@ -26,7 +26,6 @@ JAVA
 10. [Ejercicios decima semana-Proyecto: CalculadoraUTN]
 11. [Ejercicios decimo primera semana-Proyecto: Listar Personas]
 12. [Ejercicios decimo segunda semana-Proyectos: Estudiantes parte 1]
-13.
 
 PYTHON
 1. [Ejercicios primera semana-Manejo de Excepciones]
