@@ -13,7 +13,9 @@
 ## [11. Ejercicios decimo primera semana-Proyecto: Listar Personas](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/11.-Ejercicios-decimo-primera-semana-Proyecto:-Listar-Personas)
 ## [12. Ejercicios decimo segunda semana-Proyectos: Estudiantes parte 1](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/12.-Ejercicios-decimo-segunda-semana-Proyectos:-Estudiantes-parte-1)
 
-# PYTHON
+***
+
+# **PYTHON**
 
 ## [1. Ejercicios primera semana-Manejo de Excepciones](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/1.-Ejercicios-primera-semana-Manejo-de-Excepciones)
 ## [2. Ejercicios segunda semana-Manejo de Archivos](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/2.-Ejercicios-segunda-semana-Manejo-de-Archivos)
@@ -29,7 +31,9 @@
 ## 12. Décimo segunda
 ## [13. Ejercicios décimo tercera semana - Pool de conexiones con Python y Postgresql Parte 2](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/13.-Ejercicios-d%C3%A9cimo-tercera-semana---Pool-de-conexiones-con-Python-y-Postgresql-Parte-2)
 
-# JAVASCRIPT
+***
+
+# **JAVASCRIPT**
 
 ## [1. Ejercicios primera semana-Ciclos](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/1.-Ejercicios-primera-semana-Ciclos)
 ## [2. Ejercicios segunda semana-Arreglos](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/2.-Ejercicios-segunda-semana-Arreglos)
