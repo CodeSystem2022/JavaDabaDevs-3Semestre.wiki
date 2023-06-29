@@ -1,7 +1,7 @@
 
 ***
 
-# **> JAVA**
+# > JAVA
 
 ## [1. Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/1.-Ejercicios-primera-semana-Proyecto-PC-MUNDO)
 ## 2. Segunda semana
