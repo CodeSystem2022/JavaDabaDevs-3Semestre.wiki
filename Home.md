@@ -1,3 +1,4 @@
+JAVASCRIPT
 1. [Ejercicios primera semana-Ciclos]
 2. [Ejercicios segunda semana-Arreglos]
 3. [Ejercicios tercera semana-Funciones]
@@ -11,6 +12,7 @@
 11. [Ejercicios decimo primera semana- Proyecto Ventas]
 12. Décimo segunda semana-No hubo desarrollo.
 13. Décimo tercera semana-No hubo desarrollo.
+
 JAVA
 1. [Ejercicios primera semana-Proyecto PC-MUNDO]
 2. Segunda semana-No hubo desarrollo.
@@ -25,6 +27,7 @@ JAVA
 11. [Ejercicios decimo primera semana-Proyecto: Listar Personas]
 12. [Ejercicios decimo segunda semana-Proyectos: Estudiantes parte 1]
 13.
+
 PYTHON
 1. [Ejercicios primera semana-Manejo de Excepciones]
 2. [Ejercicios segunda semana-Manejo de Archivos]
