@@ -1,18 +1,18 @@
 # JAVASCRIPT
 
-1. Ejercicios primera semana-Ciclos
-2. [Ejercicios segunda semana-Arreglos]
-3. [Ejercicios tercera semana-Funciones]
-4. [Ejercicios cuarta semana-Objetos]
-5. Quinta semana-No hubo desarrollo.
-6. [Ejercicios sexta semana-Objetos 2]
-7. [Ejercicios séptima semana-Clases y Herencias]
-8. [Ejercicios octava semana-Clases segunda parte]
-9. [Ejercicios novena semana-Static]
-10. [Ejercicios decima semana-Herencia]
-11. [Ejercicios decimo primera semana- Proyecto Ventas]
-12. Décimo segunda semana-No hubo desarrollo.
-13. Décimo tercera semana-No hubo desarrollo.
+## 1. [Ejercicios primera semana-Ciclos]()
+## 2. [Ejercicios segunda semana-Arreglos]
+## 3. [Ejercicios tercera semana-Funciones]
+## 4. [Ejercicios cuarta semana-Objetos]
+## 5. Quinta semana-No hubo desarrollo.
+## 6. [Ejercicios sexta semana-Objetos 2]
+## 7. [Ejercicios séptima semana-Clases y Herencias]
+## 8. [Ejercicios octava semana-Clases segunda parte]
+## 9. [Ejercicios novena semana-Static]
+## 10. [Ejercicios decima semana-Herencia]
+## 11. [Ejercicios decimo primera semana- Proyecto Ventas]
+## 12. Décimo segunda semana-No hubo desarrollo.
+## 13. Décimo tercera semana-No hubo desarrollo.
 
 # JAVA
 
