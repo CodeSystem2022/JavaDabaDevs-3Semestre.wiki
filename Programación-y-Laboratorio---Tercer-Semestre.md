@@ -1,6 +1,6 @@
 # JAVA
 
-## [1. Ejercicios primera semana-Proyecto PC-MUNDO]()
+## [1. Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/JavaDabaDevs-3Semestre/wiki/1.-Ejercicios-primera-semana-Proyecto-PC-MUNDO)
 ## 2. Segunda semana
 ## [3. Ejercicios tercera semana-Bloque y muchos más]()
 ## [4. Ejercicios cuarta semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso]()
