@@ -1,7 +1,7 @@
 # JAVA
 
 ## [1. Ejercicios primera semana-Proyecto PC-MUNDO]()
-## [2. Segunda semana-No hubo desarrollo.
+## 2. Segunda semana
 ## [3. Ejercicios tercera semana-Bloque y muchos más]()
 ## [4. Ejercicios cuarta semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso]()
 ## [5. Ejercicios quinta semana-Sobreescritura, Polimorfismo y instanceof.]()
@@ -19,14 +19,14 @@
 ## [2. Ejercicios segunda semana-Manejo de Archivos]()
 ## [3. Ejercicios tercera semana-Proyecto catalogo pelicula]()
 ## [4. Ejercicios cuarta semana-Postgresql y Python]()
-## 5. Quinta semana-No hubo desarrollo.
+## 5. Quinta semana
 ## [6. Ejercicios sexta semana-Registros con Postgresql y Python]()
 ## [7. Ejercicios séptima semana-transacciones en postgress y python]()
 ## [8. Ejercicios octava semana-Capa de datos: Logging y PostgreSQL Parte 1]()
 ## [9. Ejercicios novena semana-Capa de Datos: Logging y Postgresql Parte 2]()
 ## [10. Ejercicios décima semana - Capa de Datos Parte 3]()
 ## [11. Ejercicios decimo primera semana - Pool de conexiones con Python y Postgresql]()
-## 12. Décimo segunda-No hubo desarrollo.
+## 12. Décimo segunda
 ## [13. Ejercicios décimo tercera semana - Pool de conexiones con Python y Postgresql Parte 2]()
 
 # JAVASCRIPT
@@ -35,12 +35,12 @@
 ## [2. Ejercicios segunda semana-Arreglos]()
 ## [3. Ejercicios tercera semana-Funciones]()
 ## [4. Ejercicios cuarta semana-Objetos]()
-## 5. Quinta semana-No hubo desarrollo.
+## 5. Quinta semana
 ## [6. Ejercicios sexta semana-Objetos 2]()
 ## [7. Ejercicios séptima semana-Clases y Herencias]()
 ## [8. Ejercicios octava semana-Clases segunda parte]()
 ## [9. Ejercicios novena semana-Static]()
 ## [10. Ejercicios decima semana-Herencia]()
 ## [11. Ejercicios decimo primera semana- Proyecto Ventas]()
-## 12. Décimo segunda semana-No hubo desarrollo.
-## 13. Décimo tercera semana-No hubo desarrollo.
+## 12. Décimo segunda semana
+## 13. Décimo tercera semana
